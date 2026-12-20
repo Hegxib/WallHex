@@ -27,6 +27,9 @@
 - Adds a tray icon — **Exit** restores your original wallpaper
 
 ---
+## *Coming Soon!*
+
+Direct Download from **Microsoft** Store!
 
 ## Install
 
