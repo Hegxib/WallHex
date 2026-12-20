@@ -84,10 +84,10 @@ Just run `WallHex.exe`. On first launch it installs itself:
 
 ### Security
 
-Signed `CN=Hegxib, O=Hegxib` (self-signed, so "Unknown publisher" is expected). No virus history. Check the hash anytime on [VirusTotal](https://www.virustotal.com/gui/file/65449A8E6AA899FF15DE763D7EECBC8A26A74FF813C711D39D273065CDD2EA69).
+Signed `CN=Hegxib, O=Hegxib` (self-signed, so "Unknown publisher" is expected). No virus history. Includes tamper and debugger detection — a modified binary or one running under a debugger exits without starting.
 
 ```
-SHA-256  65449A8E6AA899FF15DE763D7EECBC8A26A74FF813C711D39D273065CDD2EA69
+SHA-256  E89771472B23971B32E5D27AE61AC88C8FFCFB855832C418F440AF54F0933AF4
 ```
 
 ---
@@ -109,4 +109,4 @@ dotnet build src\WallHex -c Release
 
 ## 📄 License
 
-No ownership. Personal/educational use only, no commercial use. See [LICENSE](LICENSE).
+Copyright (c) 2026 Hegxib (HxB). All rights reserved. See [LICENSE](LICENSE).
