@@ -87,7 +87,7 @@ Just run `WallHex.exe`. On first launch it installs itself:
 Signed `CN=Hegxib, O=Hegxib` (self-signed, so "Unknown publisher" is expected). No virus history. Includes tamper and debugger detection — a modified binary or one running under a debugger exits without starting.
 
 ```
-SHA-256  E89771472B23971B32E5D27AE61AC88C8FFCFB855832C418F440AF54F0933AF4
+SHA-256  094F5BDD3C47E72EBB033A76C5B6DD9D79E955B6CC71BB78D1E5101CA66C5935
 ```
 
 ---
