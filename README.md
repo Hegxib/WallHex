@@ -15,6 +15,12 @@
 </div>
 
 ---
+<p align="center">
+  <a href="https://youtu.be/BhhY-8r6gsI">
+    <img src="assets/WALLHEX-TT.jpeg" alt="WallHex Demo Video" width="580" />
+  </a><br>
+  <sub>Watch the demo on YouTube</sub>
+</p>
 
 ## What it does
 
